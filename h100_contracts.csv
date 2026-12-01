@@ -23,3 +23,4 @@ date,period,h100_1y_p25_usd_per_gpu_hour,h100_1y_p75_usd_per_gpu_hour,h100_onDem
 2026-08-01,Aug 2026,2.4,3.2,,,false,true
 2026-09-01,Sep 2026,2.4,3.3,,,false,true
 2026-10-01,Oct 2026,2.5,3.3,3.4,3.8,false,false
+2026-11-01,Nov 2026,2.5,3.3,3.8,4.5,false,false
