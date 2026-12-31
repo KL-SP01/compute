@@ -1,1 +1,1 @@
-{"checkedAt": "2026-12-29T23:58:04.642682+00:00", "ok": false, "message": "SemiAnalysis fetch failed; last good CSV unchanged: HTTP Error 502: Bad Gateway"}
+{"checkedAt": "2026-12-31T01:43:45.427811+00:00", "ok": true, "newDates": 6, "latestSourceDate": "2026-12-31"}
